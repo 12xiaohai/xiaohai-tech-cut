@@ -1,0 +1,4 @@
+interface:
+  display_name: "小海科技剪辑"
+  short_description: "把电脑录屏与本人录音剪成带动态字幕和重点放大的科技教程"
+  default_prompt: "使用 $xiaohai-tech-cut 把我的录屏和录音剪成科技教程，保留原声，输出 MP4 与字幕。"
